@@ -14,13 +14,26 @@ Needs Dux with matugen installed (Dux uses it for its own colors), and a
 rho-ui with custom themes. They are due in rho-ui 0.4.0, which isn't
 released yet.
 
+Clone into a temp folder first, then move the finished folder into place.
+Dux reads `plugin.json` the moment a plugin folder appears; a clone straight
+into the plugins folder isn't finished yet, and Dux won't try again until it
+restarts.
+
 ```sh
-git clone https://github.com/matthewyjiang/rho-ui-dux ~/.config/dms/plugins/RhoUiDux
+tmp=$(mktemp -d)
+git clone https://github.com/matthewyjiang/rho-ui-dux "$tmp/RhoUiDux"
+mkdir -p ~/.config/dms/plugins
+mv "$tmp/RhoUiDux" ~/.config/dms/plugins/RhoUiDux
 dms ipc plugin-scan scan
 ```
 
-Then in Dux, open **Settings → Plugins** and turn on **rho-ui Theme**. (If the
-plugin isn't listed, press **Scan for Plugins**.)
+Then turn it on. In Dux, open **Settings → Plugins** and turn on **rho-ui
+Theme** (set Filter to All if it isn't listed). Or from a terminal:
+
+```sh
+dms ipc plugins enable rhoUiTheme
+dms ipc plugin-scan status rhoUiTheme   # prints "loaded"
+```
 
 In rho-ui, open **Settings → Appearance** and pick **Dux Dark** for dark mode
 and **Dux Light** for light mode. You only do this once: the names stay the
