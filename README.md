@@ -10,9 +10,9 @@ rho-ui itself knows nothing about Dux.
 
 ## Install
 
-Needs Dux with matugen installed (Dux uses it for its own colors), and a
-rho-ui with custom themes. They are due in rho-ui 0.4.0, which isn't
-released yet.
+Needs Dux with matugen installed (Dux uses it for its own colors), and
+rho-ui 0.4.0 or newer, the first version with custom themes
+([install guide](https://matthewyjiang.github.io/rho-ui/guide/install)).
 
 Clone into a temp folder first, then move the finished folder into place.
 Dux reads `plugin.json` the moment a plugin folder appears; a clone straight
