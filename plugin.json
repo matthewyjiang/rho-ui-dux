@@ -1,0 +1,11 @@
+{
+    "id": "rhoUiTheme",
+    "name": "rho-ui Theme",
+    "description": "Themes rho-ui from Dux's matugen palette: writes Dux Dark and Dux Light to rho-ui's custom themes folder",
+    "version": "0.1.0",
+    "author": "Matthew Jiang",
+    "type": "daemon",
+    "capabilities": ["theming"],
+    "component": "./RhoUiTheme.qml",
+    "icon": "palette"
+}
